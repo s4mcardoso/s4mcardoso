@@ -4,7 +4,7 @@ Sou Analista de Suporte e Migração, curso Análise e Desenvolvimento de Sistem
 
 Gosto de entender como as coisas funcionam por baixo, então monto laboratórios para estudar as coisas e documento tudo aqui.
 
-## Áreas de interesse
+## Áreas que estudo
 
 - **Cloud:** Microsoft Azure e Microsoft 365
 - **Segurança de identidade (IAM):** Microsoft Entra ID, Active Directory, controle de acesso e ciclo de vida de contas
